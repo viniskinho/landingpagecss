@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: Raleway;
+}
+
+body {
+  min-height: 100vh;
+  background-color: rgb(8, 4, 19);
+}
+
+p {
+  color: white;
+}
+
+#first-section {
+  background-image: linear-gradient(rgba(49, 168, 221, 0), rgba(8, 59, 103, 0.572), rgba(49, 168, 221, 0)), url(assets/images/banner.png);
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  border-bottom: 1px solid #1472b7;
+}
+
+h1 {
+  color: #1472b7;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+#first-section h1 {
+  font-weight: 900;
+  font-size: 40px;
+  background: linear-gradient(#33a8db, #1472b7);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+#first-section p {
+  width: 510px;
+  font-weight: 400;
+  font-size: 20px;
+  text-align: justify;
+}
+
+#first-section button {
+  border-image-source: linear-gradient(#2db9ff, rgb(13, 36, 208));
+  border-image-slice: 1;
+  background-color: transparent;
+  color: #2db9ff;
+  padding: 15px 30px;
+  letter-spacing: 4px;
+  font-weight: 800;
+}
+
+#elipse {
+  background-color: rgba(46, 46, 46, 0.261);
+  height: 200px;
+  width: 200px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-items: center;
+}
+
+#elipse img {
+  width: 100%;
+  height: auto;
+}
+
+#second-section {
+  gap: 30px;
+  height: 600px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid #1472b7;
+}
+
+#second-section p {
+  width: 800px;
+  text-align: center;
+}
+
+#group-modulos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.modulos {
+  border-radius: 57px;
+  border: 1px solid rgb(0, 145, 255);
+  box-shadow: inset 0px 5px 10px black;
+  height: 51px;
+  width: 535px;
+  background-color: #252525;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.modulos span {
+  color: #1472b7;
+}
+
+#third-section {
+  height: 400px;
+  background-image: url(assets/images/woman-code.png);
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: top center;
+  border-bottom: 1px solid #1472b7;
+}
+
+#third-section h1 {
+  color: white;
+  letter-spacing: 0;
+  padding: 150px;
+  text-shadow: 3px 3px 0px #1472b7;
+}
+
+#fourth-section {
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 600px;
+  border-bottom: 1px solid #1472b7;
+}
+
+#fourth-section h1 {
+  width: 700px;
+  text-align: center;
+}
+
+#fourth-section p {
+  width: 800px;
+  text-align: center;
+}
+
+footer {
+  background: linear-gradient(rgb(8, 4, 19), rgba(8, 59, 103, 0.572));
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
